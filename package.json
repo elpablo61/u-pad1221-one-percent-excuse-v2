@@ -1,0 +1,1 @@
+{"engines":{"node":">=22"},"name":"u-pad1221-one-percent-excuse-v2","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
